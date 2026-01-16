@@ -1,0 +1,23 @@
+{
+  "market_cap_threshold_bn": 50,
+  "price_change_threshold_percent": 5,
+  "check_interval_minutes": 5,
+  "notification": {
+    "type": "console",
+    "webhook_url": "",
+    "email": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "sender_email": "",
+      "sender_password": "",
+      "recipient_email": ""
+    }
+  },
+  "stocks_to_monitor": [
+    "AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA", "BRK-B",
+    "LLY", "V", "UNH", "XOM", "JPM", "JNJ", "WMT", "MA", "PG", "AVGO",
+    "HD", "CVX", "MRK", "COST", "ABBV", "KO", "PEP", "ADBE", "BAC",
+    "CRM", "NFLX", "TMO", "MCD", "CSCO", "ACN", "WFC", "LIN", "ABT",
+    "DHR", "ORCL", "AMD", "TXN", "INTC", "VZ", "PM", "DIS", "CMCSA"
+  ]
+}
