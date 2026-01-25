@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --color-notion-bg: #ffffff;
+  --color-notion-bg-secondary: #f7f6f3;
+  --color-notion-bg-hover: #efefef;
+  --color-notion-text: #37352f;
+  --color-notion-text-secondary: #787774;
+  --color-notion-border: #e3e2de;
+  --color-notion-accent: #2eaadc;
+  --color-notion-accent-hover: #0b76b7;
+}
+
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+}
+
+/* Notion-like scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d3d3d3;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b0b0b0;
+}
+
+/* Notion-like selection */
+::selection {
+  background-color: rgba(46, 170, 220, 0.2);
+}
+
+/* Custom input styles */
+input:focus, select:focus, textarea:focus {
+  outline: none;
+}
